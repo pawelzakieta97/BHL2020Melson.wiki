@@ -23,13 +23,13 @@ Równie istotne co znajomość przydziału pojemnika do danego produktu jest prz
 ## Hardware
 Hardware SmartTrash'a składa się z części:
 
-mechanicznych:
+_mechanicznych:_
 - __[listwa]__
 - __[2 rurki PCV]__
 - __[elementy wydrukowane w 3D]__
 - __[śrubki/nakrętki]__
 
-elektronicznych:
+_elektronicznych:_
 - __[RaspberryPi 4]__
 - __[2 silniki DC]__
 - __[serwomechanizm]__
