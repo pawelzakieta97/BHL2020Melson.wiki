@@ -61,5 +61,9 @@ Równie istotne co znajomość przydziału pojemnika do danego produktu jest prz
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JaY-3npJ9Ao/0.jpg)](https://www.youtube.com/watch?v=JaY-3npJ9Ao&feature=youtu.be)
 
+### Udoskonalenie mechanizmu
+Aktualna wersja projektu dysponuje jedną kamerą smartfona, która szuka kodów QR. W przyszłości, system może zostać rozbudowany o większą ilość kamer oraz wykorzystanie API Google do wyszukiwania rezultatów za pomocą obrazu. 
+
+### Możliwości rynkowe
 Cały projekt ma bardzo szerokie spektrum rozwoju. Nasz SmartTrash może działać zdecydowanie szybciej i dokładniej. Ponadto dostrzegamy w nim zastosowanie w fastfoodach, galeriach lub w miejscach gdzie śmieci nie są segregowane. Można chociażby zastosować jeden kosz który doprowadzałby śmieci do naszego układu segregującego i tam po wykryciu odpad byłby segregowany do odpowiedniego pojemnika na śmieci.
 
