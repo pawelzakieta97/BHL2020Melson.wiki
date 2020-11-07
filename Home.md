@@ -45,12 +45,14 @@ Po otrzymaniu informacji do którego śmietnika wyrzucić śmieć (szkło, metal
 ![](https://github.com/pawelzakieta97/BHL2020Melson/blob/master/images/Solid.png)
 
 ## Miejsce SmartTrasha w gospodarstwie domowym
-Nasze urządzenie `SmartTrash` pozwala ułatwić optymalny podział odpadów. To pozornie trywialne zadanie może okazać się problematyczne dla niektórych artykułów (takich jak kartony po mleku). 
+Nasze urządzenie  pozwala ułatwić optymalny podział odpadów. To pozornie trywialne zadanie może okazać się problematyczne dla niektórych artykułów (takich jak kartony po mleku). 
 
 ![confused](https://hookagency.com/wp-content/uploads/2017/07/shitty-stock-photos.jpg)
 
 Równie istotne co znajomość przydziału pojemnika do danego produktu jest przyzwyczajenie domowników do segregacji odpadów od najmłodszych lat. Nie każdy rodzic ma jednak czas na baczne obserwowanie, czy jego pociecha stosuje się do zasad segregacji. W takim wypadku, nasze rozwiązanie zapewni dziecku zabawę poprzez naukę. Zapewniamy, że dzieci będą z przyjemnością segregowały śmieci :) .
 ![child](https://previews.123rf.com/images/oksun70/oksun701210/oksun70121000242/15971636-happy-child-girl-with-hands-thumbs-up.jpg)
+
+
 
 
 ## Potencjał rozwoju
