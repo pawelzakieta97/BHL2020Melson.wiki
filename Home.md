@@ -1,6 +1,6 @@
 # SmartTrash
 ## Opis projektu
-W dzisiejszych czasach wybór ludzie mają dostęp do szerokiej gamy urządzeń pozwalających na oszczędzanie zasobów w gospodarstwie domowym (inteligentne energooszczędne żarówki, panele fotowoltaiczne itp.). Ekonomiczny tryb życia nie jest jest jednak tożsamy z byciem ekologicznym. Równie istotne z punktu widzenia czystości naszej planety jest zachowywanie pewnych nawyków , takich jak segregowanie śmieci. 
+W dzisiejszych czasach wybór ludzie mają dostęp do szerokiej gamy urządzeń pozwalających na oszczędzanie zasobów w gospodarstwie domowym (inteligentne energooszczędne żarówki, panele fotowoltaiczne itp.). Ekonomiczny tryb życia nie jest jest jednak tożsamy z byciem ekologicznym. Równie istotne z punktu widzenia czystości naszej planety jest zachowywanie pewnych nawyków, takich jak segregowanie śmieci. 
 
 ## Zasada działania
 Urządzenie SmartTrash skanuje obiekt za pomocą zestawu kamer w celu identyfikacji przedmiotu. Kiedy się to powiedzie, urządzenie łączy się z naszą bazą danych w celu przydziału odpowiedniej kategorii śmieci. Proces podziału śmieci można podzielić na 3 główne fazy
@@ -20,5 +20,6 @@ Nasze urządzenie `SmartTrash` pozwala ułatwić optymalny podział odpadów. To
 Równie istotne co znajomość przydziału pojemnika do danego produktu jest przyzwyczajenie domowników do segregacji odpadów od najmłodszych lat. Nie każdy rodzic ma jednak czas na baczne obserwowanie, czy jego pociecha stosuje się do zasad segregacji. W takim wypadku, nasze rozwiązanie zapewni dziecku zabawę poprzez naukę. Zapewniamy, że dzieci będą z przyjemnością segregowały śmieci :) .
 ![child](https://previews.123rf.com/images/oksun70/oksun701210/oksun70121000242/15971636-happy-child-girl-with-hands-thumbs-up.jpg)
 
-## Potencjalne 
+## Potencjał rozwoju
+
 
