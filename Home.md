@@ -20,10 +20,25 @@ Nasze urządzenie `SmartTrash` pozwala ułatwić optymalny podział odpadów. To
 Równie istotne co znajomość przydziału pojemnika do danego produktu jest przyzwyczajenie domowników do segregacji odpadów od najmłodszych lat. Nie każdy rodzic ma jednak czas na baczne obserwowanie, czy jego pociecha stosuje się do zasad segregacji. W takim wypadku, nasze rozwiązanie zapewni dziecku zabawę poprzez naukę. Zapewniamy, że dzieci będą z przyjemnością segregowały śmieci :) .
 ![child](https://previews.123rf.com/images/oksun70/oksun701210/oksun70121000242/15971636-happy-child-girl-with-hands-thumbs-up.jpg)
 
-## Potencjał rozwoju
-
 ## Hardware
-Super wszystko działa, paczcie
+Hardware SmartTrash'a składa się z części:
+**mechanicznych:**
+- __[listwa]__
+- __[2 rurki PCV]__
+- __[elementy wydrukowane w 3D]__
+- __[śrubki/nakrętki]__
+**elektronicznych**
+- __[RaspberryPi 4]__
+- __[2 silniki DC]__
+- __[serwomechanizm]__
+- __[czujnik światła]__
+- __[kamera z telefonu]__
+
+Po otrzymaniu informacji do którego śmietnika wyrzucić śmieć (szkło, metal/plastik, papier) urządzenie przystępuje do działania.
+3 śmietniki są od siebie oddalone o ok. 40cm. Chwytak ze śmieciem przesuwa się do odpowiedniego miejsca, a następnie zrzuca odpad obracając się na serwomechaniźmie o 90 stopni. Wózek, do którego jest podłączony serwomechanizm z chwytakiem bada swoje położenie na podstawie enkodera optycznego. Składa się na niego czujnik natężenia światła, który jest umieszczony nad listwą, na której są czarno-białe paski (każdy o szerokości 15mm). Czujnik światła znajdując się nad białym paskiem zwraca stan wysoki, a nad czarnym stan niski. Dzięki temu można zastosować enkoder inkrementalny, który zlicza ilość przejść z czarnego na biały pasek.
+
+
+## Potencjał rozwoju
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/m7VP36diOKY/0.jpg)](https://www.youtube.com/watch?v=m7VP36diOKY&ab_channel=ElectroBOOM)
 
