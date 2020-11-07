@@ -3,6 +3,7 @@
 W dzisiejszych czasach wybór ludzie mają dostęp do szerokiej gamy urządzeń pozwalających na oszczędzanie zasobów w gospodarstwie domowym (inteligentne energooszczędne żarówki, panele fotowoltaiczne itp.). Ekonomiczny tryb życia nie jest jest jednak tożsamy z byciem ekologicznym. Równie istotne z punktu widzenia czystości naszej planety jest zachowywanie pewnych nawyków, takich jak segregowanie śmieci. 
 
 ## Zasada działania
+![](https://i.imgur.com/jRIEvVt.png)
 Urządzenie SmartTrash skanuje obiekt za pomocą zestawu kamer w celu identyfikacji przedmiotu. Kiedy się to powiedzie, urządzenie łączy się z naszą bazą danych w celu przydziału odpowiedniej kategorii śmieci. Proces podziału śmieci można podzielić na 3 główne fazy
 
 ### Detekcja
