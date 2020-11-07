@@ -29,7 +29,7 @@ Element jeżdżący połączony jest z serwem poprzez płytkę, która jest doci
 
 ![](https://github.com/pawelzakieta97/BHL2020Melson/blob/master/images/płytka.png)
 
-Natomiast sam serwomechanizm łączy się z chwytakiem który uległ w trakcie realizacji projektu różnym modyfikacją które polepszyły jego działanie.
+Sam serwomechanizm łączy się z chwytakiem który uległ w trakcie realizacji projektu różnym modyfikacją które polepszyły jego działanie.
 
 
 _elektronicznych:_
