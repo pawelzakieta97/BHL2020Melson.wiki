@@ -22,4 +22,8 @@ Równie istotne co znajomość przydziału pojemnika do danego produktu jest prz
 
 ## Potencjał rozwoju
 
+## Hardware
+Super wszystko działa, paczcie
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/m7VP36diOKY/0.jpg)](https://www.youtube.com/watch?v=m7VP36diOKY&ab_channel=ElectroBOOM)
 
