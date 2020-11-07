@@ -4,6 +4,7 @@ W dzisiejszych czasach wybór ludzie mają dostęp do szerokiej gamy urządzeń 
 
 ## Zasada działania
 ![](https://i.imgur.com/jRIEvVt.png)
+
 Urządzenie SmartTrash skanuje obiekt za pomocą zestawu kamer w celu identyfikacji przedmiotu. Kiedy się to powiedzie, urządzenie łączy się z naszą bazą danych w celu przydziału odpowiedniej kategorii śmieci. Proces podziału śmieci można podzielić na 3 główne fazy
 
 ### Detekcja
