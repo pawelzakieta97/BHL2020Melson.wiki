@@ -22,7 +22,7 @@ _mechanicznych:_
 - __łożyska__
 
 Cały wózek wraz z kołami jest wydrukowany w 3d. Napędzany jest przez 2 silniki umieszczone w jego górnej części i porusza się po 2 rurkach PCV. Element jeżdżący połączony jest z serwem poprzez płytkę, natomiast samo serwo łączy się z chwytakiem który uległ w trakcie realizacji projektu różnym modyfikacją które polepszyły jego działanie.
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/m7VP36diOKY/0.jpg)](https://imgur.com/bJmka5l)
+[![IMAGE ALT TEXT HERE](https://imgur.com/bJmka5l))
 [![IMAGE ALT TEXT HERE](https://imgur.com/7eq8OiZ)
 
 
