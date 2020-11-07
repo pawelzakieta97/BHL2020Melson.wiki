@@ -1,0 +1,24 @@
+# SmartTrash
+## Opis projektu
+W dzisiejszych czasach wybór ludzie mają dostęp do szerokiej gamy urządzeń pozwalających na oszczędzanie zasobów w gospodarstwie domowym (inteligentne energooszczędne żarówki, panele fotowoltaiczne itp.). Ekonomiczny tryb życia nie jest jest jednak tożsamy z byciem ekologicznym. Równie istotne z punktu widzenia czystości naszej planety jest zachowywanie pewnych nawyków , takich jak segregowanie śmieci. 
+
+## Zasada działania
+Urządzenie SmartTrash skanuje obiekt za pomocą zestawu kamer w celu identyfikacji przedmiotu. Kiedy się to powiedzie, urządzenie łączy się z naszą bazą danych w celu przydziału odpowiedniej kategorii śmieci. Proces podziału śmieci można podzielić na 3 główne fazy
+
+### Detekcja
+Pierwsza faza polega na detekcji umieszczenia przedmiotu w pojemniku. Jeśli kamery obserwujące pojemnik wykrywają gwałtowną zmianę obrazu, inicjują proces segregacji.
+### Identyfikacja
+Następnie obrazy z kamer są analizowane w poszukiwaniu kodu kreskowego, który jest najpewniejszą metodą identyfikacji przedmiotów. Jeśli kod kreskowy nie zostanie znaleziony, obraz odpadu może zostać poddany analizie przez silnik Google. 
+### Podział
+Trzecia faza to wyznaczenie odpowiedniego rodzaju pojemnika dla danego odpadu. Jeśli odnaleziony został kod kreskowy, przeszukana zostaje nasza baza danych. Jeśli nie ma go w bazie dancyh, to za pomocą web scrapera szukamy informacji w internecie na temat danego artykułu, zwracając uwagę na słowa kluczowe (takie jak "puszka", "szklana" itp). Podobny web scraping może zostać wykonany w przypadku, kiedy kodu kreskowego nie udało się odnaleźć, tylko korzystając z wyników z silnika. 
+
+## Miejsce SmartTrasha w gospodarstwie domowym
+Nasze urządzenie `SmartTrash` pozwala ułatwić optymalny podział odpadów. To pozornie trywialne zadanie może okazać się problematyczne dla niektórych artykułów (takich jak kartony po mleku). 
+
+![confused](https://hookagency.com/wp-content/uploads/2017/07/shitty-stock-photos.jpg)
+
+Równie istotne co znajomość przydziału pojemnika do danego produktu jest przyzwyczajenie domowników do segregacji odpadów od najmłodszych lat. Nie każdy rodzic ma jednak czas na baczne obserwowanie, czy jego pociecha stosuje się do zasad segregacji. W takim wypadku, nasze rozwiązanie zapewni dziecku zabawę poprzez naukę. Zapewniamy, że dzieci będą z przyjemnością segregowały śmieci :) .
+![child](https://previews.123rf.com/images/oksun70/oksun701210/oksun70121000242/15971636-happy-child-girl-with-hands-thumbs-up.jpg)
+
+## Potencjalne 
+
